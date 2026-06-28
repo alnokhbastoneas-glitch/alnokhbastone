@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>النخبة ستون | Al Nokhba Stone - روعة الحجر المصري</title>
+    <meta name="description" content="شركة النخبة ستون - رائدة في تصدير وتوريد الرخام والجرانيت المصري والمستورد بأعلى معايير الجودة العالمية">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Montserrat:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-black: #0a0a0a;
+            --gold: #c9a96e;
+            --gold-light: #d4af37;
+            --cream: #f8f5f0;
+            --light-gray: #e0e0e0;
+            --dark-brown: #3d2b1f;
+            --white: #ffffff;
+            --whatsapp: #25D366;
+            --overlay: rgba(10, 10, 10, 0.85);
+            --overlay-light: rgba(10, 10, 10, 0.6);
+            --gold-glow: rgba(201, 169, 110, 0.25);
+            --gold-shadow: rgba(201, 169, 110, 0.3);
+            --font-arabic: 'Cairo', sans-serif;
+            --font-english: 'Montserrat', sans-serif;
+            --font-body: 'Poppins', sans-serif;
+            --transition: all 0.3s ease-in-out;
+            --transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: var(--font-arabic);
+            background-color: var(--cream);
+            color: var(--primary-black);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        img { max-width: 100%; height: auto; display: block; }
+        ul { list-style: none; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 24px; }
+
+        .header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            height: 80px;
+            background: transparent;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        .header.scrolled {
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.2);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-icon {
+            width: 50px; height: 50px;
+            background: var(--gold);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-arabic);
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary-black);
+        }
+        .logo-text {
+            font-family: var(--font-arabic);
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1.2;
+        }
+        .logo-text span {
+            display: block;
+            font-family: var(--font-english);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--cream);
+        }
+        .nav { display: flex; align-items: center; gap: 32px; }
+        .nav-link {
+            font-family: var(--font-arabic);
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--cream);
+            position: relative;
+            padding: 8px 0;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0; right: 0;
+            width: 0; height: 2px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+        .nav-link:hover { color: var(--gold); }
+        .nav-link:hover::after { width: 100%; }
+        .header-actions { display: flex; align-items: center; gap: 16px; }
+        .lang-switcher {
+            display: flex; gap: 8px;
+            font-family: var(--font-english);
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .lang-switcher a { color: var(--cream); opacity: 0.6; padding: 4px 8px; cursor: pointer; }
+        .lang-switcher a.active { color: var(--gold); opacity: 1; }
+        .lang-switcher a:hover { opacity: 1; color: var(--gold); }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 28px;
+            font-family: var(--font-arabic);
+            font-size: 14px;
+            font-weight: 700;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            outline: none;
+        }
+        .btn-gold { background: var(--gold); color: var(--primary-black); }
+        .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 4px 16px var(--gold-shadow); }
+        .btn-outline { background: transparent; color: var(--gold); border: 2px solid var(--gold); }
+        .btn-outline:hover { background: var(--gold); color: var(--primary-black); transform: translateY(-2px); }
+        .btn-large { padding: 16px 40px; font-size: 16px; }
+        .mobile-menu-btn { display: none; background: none; border: none; color: var(--gold); font-size: 24px; cursor: pointer; }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(135deg, var(--overlay) 0%, var(--overlay-light) 100%),
+                        url('https://images.unsplash.com/photo-1600607686527-6fb886090705?w=1920') center/cover no-repeat;
+            text-align: center;
+            padding: 120px 24px 80px;
+        }
+        .hero-content { max-width: 900px; position: relative; z-index: 2; }
+        .hero-logo {
+            width: 100px; height: 100px;
+            background: var(--gold);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+            font-family: var(--font-arabic);
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary-black);
+        }
+        .hero-title {
+            font-family: var(--font-arabic);
+            font-size: 56px;
+            font-weight: 800;
+            color: var(--cream);
+            line-height: 1.3;
+            margin-bottom: 16px;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        .hero-subtitle-en {
+            font-family: var(--font-english);
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+        }
+        .hero-description {
+            font-family: var(--font-arabic);
+            font-size: 18px;
+            color: var(--light-gray);
+            max-width: 650px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+        }
+        .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--gold);
+            font-size: 24px;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+
+        .section { padding: 96px 0; }
+        .section-title {
+            font-family: var(--font-arabic);
+            font-size: 42px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+        .section-subtitle {
+            font-family: var(--font-arabic);
+            font-size: 18px;
+            text-align: center;
+            margin-bottom: 64px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .section-dark { background: var(--primary-black); }
+        .section-dark .section-title { color: var(--cream); }
+        .section-dark .section-subtitle { color: var(--gold); }
+        .section-light { background: var(--cream); }
+        .section-light .section-title { color: var(--primary-black); }
+        .section-light .section-subtitle { color: var(--dark-brown); }
+
+        .welcome-text {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 64px;
+            font-family: var(--font-arabic);
+            font-size: 18px;
+            color: var(--dark-brown);
+            line-height: 1.8;
+        }
+        .features-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; }
+        .feature-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 40px 24px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: var(--transition);
+        }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+        .feature-icon {
+            width: 60px; height: 60px;
+            background: rgba(201, 169, 110, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+            color: var(--gold);
+        }
+        .feature-title {
+            font-family: var(--font-arabic);
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-black);
+            line-height: 1.5;
+        }
+
+        .categories-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .category-card {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            aspect-ratio: 3/2;
+            cursor: pointer;
+        }
+        .category-card img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+        .category-card:hover img { transform: scale(1.1); }
+        .category-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.3) 50%, transparent 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 24px;
+            transition: var(--transition);
+        }
+        .category-card:hover .category-overlay { background: linear-gradient(to top, rgba(10,10,10,0.98) 0%, rgba(10,10,10,0.5) 100%); }
+        .category-card:hover { box-shadow: 0 0 0 2px var(--gold); }
+        .category-en {
+            font-family: var(--font-english);
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--gold);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+        .category-name {
+            font-family: var(--font-arabic);
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--cream);
+        }
+
+        .products-tabs { display: flex; justify-content: center; gap: 16px; margin-bottom: 48px; }
+        .tab-btn {
+            padding: 12px 32px;
+            font-family: var(--font-arabic);
+            font-size: 15px;
+            font-weight: 700;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid var(--primary-black);
+            background: transparent;
+            color: var(--primary-black);
+        }
+        .tab-btn.active { background: var(--gold); color: var(--primary-black); border-color: var(--gold); }
+        .tab-btn:hover:not(.active) { background: rgba(201, 169, 110, 0.1); }
+        .products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+        .product-card {
+            background: var(--white);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: var(--transition);
+        }
+        .product-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px var(--gold-glow); }
+        .product-image { aspect-ratio: 1; overflow: hidden; }
+        .product-image img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+        .product-card:hover .product-image img { transform: scale(1.05); }
+        .product-info { padding: 16px; }
+        .product-name {
+            font-family: var(--font-arabic);
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-black);
+            margin-bottom: 4px;
+        }
+        .product-desc {
+            font-family: var(--font-arabic);
+            font-size: 13px;
+            color: var(--dark-brown);
+        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+
+        .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+        .why-item { text-align: center; padding: 32px 24px; position: relative; }
+        .why-number {
+            font-family: var(--font-english);
+            font-size: 72px;
+            font-weight: 800;
+            color: var(--gold);
+            opacity: 0.15;
+            line-height: 1;
+            margin-bottom: -20px;
+        }
+        .why-icon {
+            width: 56px; height: 56px;
+            background: rgba(201, 169, 110, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            font-size: 24px;
+            color: var(--gold);
+        }
+        .why-title {
+            font-family: var(--font-arabic);
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--cream);
+            margin-bottom: 8px;
+        }
+        .why-desc {
+            font-family: var(--font-arabic);
+            font-size: 14px;
+            color: var(--light-gray);
+            line-height: 1.6;
+        }
+
+        .video-section {
+            height: 500px;
+            position: relative;
+            background: linear-gradient(rgba(10,10,10,0.5), rgba(10,10,10,0.5)),
+                        url('https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=1920') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .play-btn {
+            width: 80px; height: 80px;
+            background: rgba(201, 169, 110, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+        .play-btn:hover { transform: scale(1.1); background: var(--gold); }
+        .play-btn i { font-size: 28px; color: var(--primary-black); margin-right: -4px; }
+        .play-btn::before {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.3); opacity: 0; } }
+
+        .contact-cta {
+            background: linear-gradient(rgba(10,10,10,0.8), rgba(10,10,10,0.8)),
+                        url('https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=1920') center/cover no-repeat;
+            padding: 120px 24px;
+            text-align: center;
+        }
+        .contact-cta-title {
+            font-family: var(--font-arabic);
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--cream);
+            margin-bottom: 8px;
+        }
+        .contact-cta-subtitle {
+            font-family: var(--font-english);
+            font-size: 18px;
+            color: var(--gold);
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .footer {
+            background: var(--primary-black);
+            padding: 64px 0 0;
+            border-top: 1px solid rgba(201, 169, 110, 0.3);
+        }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.5fr; gap: 48px; margin-bottom: 48px; }
+        .footer-col-title {
+            font-family: var(--font-arabic);
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+        .footer-about-text {
+            font-family: var(--font-arabic);
+            font-size: 14px;
+            color: var(--light-gray);
+            line-height: 1.8;
+            max-width: 250px;
+        }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a {
+            font-family: var(--font-arabic);
+            font-size: 14px;
+            color: var(--light-gray);
+            transition: var(--transition);
+        }
+        .footer-links a:hover { color: var(--gold); padding-right: 4px; }
+        .footer-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            font-family: var(--font-arabic);
+            font-size: 14px;
+            color: var(--light-gray);
+        }
+        .footer-contact-item i { color: var(--gold); width: 20px; }
+        .social-links { display: flex; gap: 12px; margin-top: 16px; }
+        .social-links a {
+            width: 36px; height: 36px;
+            background: rgba(201, 169, 110, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 16px;
+            transition: var(--transition);
+        }
+        .social-links a:hover { background: var(--gold); color: var(--primary-black); transform: translateY(-2px); }
+        .copyright { background: #000; padding: 20px; text-align: center; }
+        .copyright-text {
+            font-family: var(--font-arabic);
+            font-size: 13px;
+            color: var(--light-gray);
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px; left: 24px;
+            width: 56px; height: 56px;
+            background: var(--whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 28px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: var(--transition);
+        }
+        .whatsapp-float:hover { transform: scale(1.1); }
+        .back-to-top {
+            position: fixed;
+            bottom: 24px; left: 96px;
+            width: 48px; height: 48px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-black);
+            font-size: 18px;
+            cursor: pointer;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            border: none;
+        }
+        .back-to-top.visible { opacity: 1; visibility: visible; }
+        .back-to-top:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: var(--primary-black);
+            z-index: 1001;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        .mobile-menu.active { opacity: 1; visibility: visible; }
+        .mobile-menu-close {
+            position: absolute;
+            top: 24px; left: 24px;
+            background: none;
+            border: none;
+            color: var(--gold);
+            font-size: 28px;
+            cursor: pointer;
+        }
+        .mobile-menu a {
+            font-family: var(--font-arabic);
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--cream);
+        }
+        .mobile-menu a:hover { color: var(--gold); }
+
+        .fade-in { opacity: 0; transform: translateY(30px); transition: var(--transition-slow); }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        @media (max-width: 1024px) {
+            .features-grid { grid-template-columns: repeat(3, 1fr); }
+            .categories-grid { grid-template-columns: repeat(2, 1fr); }
+            .products-grid { grid-template-columns: repeat(3, 1fr); }
+            .why-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .header { height: 64px; }
+            .nav { display: none; }
+            .header-actions .btn { display: none; }
+            .mobile-menu-btn { display: block; }
+            .hero-title { font-size: 32px; }
+            .hero-subtitle-en { font-size: 16px; }
+            .hero-description { font-size: 15px; }
+            .section { padding: 64px 0; }
+            .section-title { font-size: 28px; }
+            .features-grid { grid-template-columns: 1fr; }
+            .categories-grid { grid-template-columns: 1fr; }
+            .products-grid { grid-template-columns: repeat(2, 1fr); }
+            .why-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .video-section { height: 300px; }
+            .contact-cta-title { font-size: 24px; }
+            .products-tabs { flex-wrap: wrap; }
+        }
+        @media (max-width: 480px) {
+            .products-grid { grid-template-columns: 1fr; }
+            .hero-buttons { flex-direction: column; align-items: center; }
+            .btn-large { width: 100%; max-width: 280px; }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <div class="logo-icon">الن</div>
+                <div class="logo-text">
+                    <span data-ar="النخبة ستون" data-en="Al Nokhba Stone">النخبة ستون</span>
+                    <span>AL NOKHBA STONE</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="#hero" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="#products" class="nav-link" data-ar="المنتجات" data-en="Products">المنتجات</a>
+                <a href="#work" class="nav-link" data-ar="أعمالنا" data-en="Our Work">أعمالنا</a>
+                <a href="#about" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a>
+                <a href="#why" class="nav-link" data-ar="لماذا نحن" data-en="Why Us">لماذا نحن</a>
+                <a href="#contact" class="nav-link" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <a href="#" class="active" onclick="switchLang('ar', event)">AR</a>
+                    <a href="#" onclick="switchLang('en', event)">EN</a>
+                </div>
+                <a href="#contact" class="btn btn-outline" data-ar="اطلب عرض سعر" data-en="Get Quote">اطلب عرض سعر</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== MOBILE MENU ==================== -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="mobileMenuClose">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="#hero" class="mobile-nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#products" class="mobile-nav-link" data-ar="المنتجات" data-en="Products">المنتجات</a>
+        <a href="#work" class="mobile-nav-link" data-ar="أعمالنا" data-en="Our Work">أعمالنا</a>
+        <a href="#about" class="mobile-nav-link" data-ar="من نحن" data-en="About Us">من نحن</a>
+        <a href="#why" class="mobile-nav-link" data-ar="لماذا نحن" data-en="Why Us">لماذا نحن</a>
+        <a href="#contact" class="mobile-nav-link" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+    </div>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-content fade-in">
+            <div class="hero-logo">الن</div>
+            <h1 class="hero-title" data-ar="النخبة ستون — روعة الحجر المصري" data-en="Al Nokhba Stone — The Elegance of Egyptian Stone">النخبة ستون — روعة الحجر المصري</h1>
+            <p class="hero-subtitle-en">Al Nokhba Stone — The Elegance of Egyptian Stone</p>
+            <p class="hero-description" data-ar="شركة رائدة في تصدير وتوريد الرخام والجرانيت المصري والمستورد بأعلى معايير الجودة العالمية" data-en="A leading company in exporting and supplying Egyptian and imported marble and granite with the highest global quality standards">شركة رائدة في تصدير وتوريد الرخام والجرانيت المصري والمستورد بأعلى معايير الجودة العالمية</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-gold btn-large">
+                    <i class="fas fa-th-large"></i>
+                    <span data-ar="استكشف منتجاتنا" data-en="Explore Products">استكشف منتجاتنا</span>
+                </a>
+                <a href="#contact" class="btn btn-outline btn-large">
+                    <i class="fas fa-file-invoice"></i>
+                    <span data-ar="اطلب عرض سعر" data-en="Request Quote">اطلب عرض سعر</span>
+                </a>
+                <a href="#contact" class="btn btn-outline btn-large">
+                    <i class="fas fa-phone"></i>
+                    <span data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" onclick="document.getElementById('welcome').scrollIntoView({behavior:'smooth'})">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ==================== WELCOME SECTION ==================== -->
+    <section class="section section-light" id="welcome">
+        <div class="container">
+            <h2 class="section-title fade-in" data-ar="مرحباً بكم في النخبة ستون" data-en="Welcome to Al Nokhba Stone">مرحباً بكم في النخبة ستون</h2>
+            <p class="section-subtitle fade-in" data-ar="شركتكم الموثوقة في عالم الحجر الطبيعي الفاخر" data-en="Your trusted partner in the world of luxury natural stone">شركتكم الموثوقة في عالم الحجر الطبيعي الفاخر</p>
+            <p class="welcome-text fade-in" data-ar="تأسست النخبة ستون في مصر لتكون رائدة في مجال الرخام والجرانيت المصري والمستورد. نمتلك خبرة واسعة في التوريد والتركيب والتصدير لدول عديدة حول العالم. نلتزم بأعلى معايير الجودة ونقدم حلولاً متكاملة لمشاريعكم السكنية والتجارية والفندقية." data-en="Al Nokhba Stone was established in Egypt to be a leader in the field of Egyptian and imported marble and granite. We have extensive experience in supply, installation, and export to many countries around the world. We adhere to the highest quality standards and provide comprehensive solutions for your residential, commercial, and hotel projects.">تأسست النخبة ستون في مصر لتكون رائدة في مجال الرخام والجرانيت المصري والمستورد. نمتلك خبرة واسعة في التوريد والتركيب والتصدير لدول عديدة حول العالم. نلتزم بأعلى معايير الجودة ونقدم حلولاً متكاملة لمشاريعكم السكنية والتجارية والفندقية.</p>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                    <h3 class="feature-title" data-ar="تصنيع بأعلى جودة" data-en="Highest Quality Manufacturing">تصنيع بأعلى جودة</h3>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <h3 class="feature-title" data-ar="توريد مباشر بأسعار تنافسية" data-en="Direct Supply at Competitive Prices">توريد مباشر بأسعار تنافسية</h3>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon"><i class="fas fa-tools"></i></div>
+                    <h3 class="feature-title" data-ar="تركيب احترافي" data-en="Professional Installation">تركيب احترافي</h3>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon"><i class="fas fa-globe"></i></div>
+                    <h3 class="feature-title" data-ar="تصدير عالمي" data-en="Global Export">تصدير عالمي</h3>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon"><i class="fas fa-sparkles"></i></div>
+                    <h3 class="feature-title" data-ar="تلميع وترميم" data-en="Polishing & Restoration">تلميع وترميم</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATEGORIES SECTION ==================== -->
+    <section class="section section-dark" id="categories">
+        <div class="container">
+            <h2 class="section-title fade-in" data-ar="تصنيفات منتجاتنا" data-en="Our Product Categories">تصنيفات منتجاتنا</h2>
+            <p class="section-subtitle fade-in" data-ar="اكتشف تشكيلتنا الواسعة من الحجر الطبيعي" data-en="Discover our wide range of natural stone">اكتشف تشكيلتنا الواسعة من الحجر الطبيعي</p>
+            <div class="categories-grid">
+                <div class="category-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=600" alt="Egyptian Marble">
+                    <div class="category-overlay">
+                        <span class="category-en">Egyptian Marble</span>
+                        <h3 class="category-name" data-ar="رخام مصري" data-en="Egyptian Marble">رخام مصري</h3>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=600" alt="Egyptian Granite">
+                    <div class="category-overlay">
+                        <span class="category-en">Egyptian Granite</span>
+                        <h3 class="category-name" data-ar="جرانيت مصري" data-en="Egyptian Granite">جرانيت مصري</h3>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?w=600" alt="Egyptian Limestone">
+                    <div class="category-overlay">
+                        <span class="category-en">Egyptian Limestone</span>
+                        <h3 class="category-name" data-ar="حجر جيري مصري" data-en="Egyptian Limestone">حجر جيري مصري</h3>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600" alt="Imported Marble">
+                    <div class="category-overlay">
+                        <span class="category-en">Imported Marble</span>
+                        <h3 class="category-name" data-ar="رخام مستورد" data-en="Imported Marble">رخام مستورد</h3>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Imported Granite">
+                    <div class="category-overlay">
+                        <span class="category-en">Imported Granite</span>
+                        <h3 class="category-name" data-ar="جرانيت مستورد" data-en="Imported Granite">جرانيت مستورد</h3>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Quartz">
+                    <div class="category-overlay">
+                        <span class="category-en">Quartz</span>
+                        <h3 class="category-name" data-ar="كوارتز" data-en="Quartz">كوارتز</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCTS SECTION ==================== -->
+    <section class="section section-light" id="products">
+        <div class="container">
+            <h2 class="section-title fade-in" data-ar="منتجاتنا المميزة" data-en="Our Featured Products">منتجاتنا المميزة</h2>
+            <p class="section-subtitle fade-in" data-ar="أفضل أنواع الرخام والجرانيت المصري" data-en="The finest Egyptian marble and granite">أفضل أنواع الرخام والجرانيت المصري</p>
+            <div class="products-tabs fade-in">
+                <button class="tab-btn active" data-tab="marble" data-ar="رخام مصري" data-en="Egyptian Marble">رخام مصري</button>
+                <button class="tab-btn" data-tab="granite" data-ar="جرانيت مصري" data-en="Egyptian Granite">جرانيت مصري</button>
+            </div>
+            <div class="tab-content active" id="marble-tab">
+                <div class="products-grid">
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Sunny Minia"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="سني مينيا" data-en="Sunny Minia">سني مينيا</h3><p class="product-desc">Sunny Minia - <span data-ar="رخام بيج فاخر" data-en="Premium Beige Marble">رخام بيج فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400" alt="Galala Cream"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="جلالة كريم" data-en="Galala Cream">جلالة كريم</h3><p class="product-desc">Galala Cream - <span data-ar="رخام كريمي أنيق" data-en="Elegant Cream Marble">رخام كريمي أنيق</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Galala Extra"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="جلالة إكسترا" data-en="Galala Extra">جلالة إكسترا</h3><p class="product-desc">Galala Extra - <span data-ar="رخام فاخر بدرجات كريمية" data-en="Premium Cream Marble">رخام فاخر بدرجات كريمية</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=400" alt="Catherine"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="كاثرين" data-en="Catherine">كاثرين</h3><p class="product-desc">Catherine - <span data-ar="رخام رمادي فاخر" data-en="Premium Grey Marble">رخام رمادي فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=400" alt="Khatameya"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="الخطامية" data-en="Khatameya">الخطامية</h3><p class="product-desc">Khatameya - <span data-ar="رخام بيج بعروق ذهبية" data-en="Beige Marble with Golden Veins">رخام بيج بعروق ذهبية</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?w=400" alt="Dark Milly Grey"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="ميلي غراي داكن" data-en="Dark Milly Grey">ميلي غراي داكن</h3><p class="product-desc">Dark Milly Grey - <span data-ar="رخام رمادي داكن" data-en="Dark Grey Marble">رخام رمادي داكن</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=400" alt="Milly Brown"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="ميلي براون" data-en="Milly Brown">ميلي براون</h3><p class="product-desc">Milly Brown - <span data-ar="رخام بني فاخر" data-en="Premium Brown Marble">رخام بني فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=400" alt="Samaha Beige"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="سماحة بيج" data-en="Samaha Beige">سماحة بيج</h3><p class="product-desc">Samaha Beige - <span data-ar="رخام بيج ناعم" data-en="Soft Beige Marble">رخام بيج ناعم</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Fletto"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="فليتو" data-en="Fletto">فليتو</h3><p class="product-desc">Fletto - <span data-ar="رخام بيج بعروق رقيقة" data-en="Beige Marble with Fine Veins">رخام بيج بعروق رقيقة</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400" alt="Silvia Minya"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="سيلفيا مينيا" data-en="Silvia Minya">سيلفيا مينيا</h3><p class="product-desc">Silvia Minya - <span data-ar="رخام رمادي فاتح" data-en="Light Grey Marble">رخام رمادي فاتح</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Trista Beige"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="تريستا بيج" data-en="Trista Beige">تريستا بيج</h3><p class="product-desc">Trista Beige - <span data-ar="رخام بيج كلاسيكي" data-en="Classic Beige Marble">رخام بيج كلاسيكي</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=400" alt="Trista Grey"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="تريستا غراي" data-en="Trista Grey">تريستا غراي</h3><p class="product-desc">Trista Grey - <span data-ar="رخام رمادي أنيق" data-en="Elegant Grey Marble">رخام رمادي أنيق</span></p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="granite-tab">
+                <div class="products-grid">
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Aswan Black"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="أسوان أسود" data-en="Aswan Black">أسوان أسود</h3><p class="product-desc">Aswan Black - <span data-ar="جرانيت أسود فاخر" data-en="Premium Black Granite">جرانيت أسود فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400" alt="Gondola"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="جوندولا" data-en="Gondola">جوندولا</h3><p class="product-desc">Gondola - <span data-ar="جرانيت رمادي فاخر" data-en="Premium Grey Granite">جرانيت رمادي فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Company Gray"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="كومباني غراي" data-en="Company Gray">كومباني غراي</h3><p class="product-desc">Company Gray - <span data-ar="جرانيت رمادي متوسط" data-en="Medium Grey Granite">جرانيت رمادي متوسط</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=400" alt="Halayeb"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="حلايب" data-en="Halayeb">حلايب</h3><p class="product-desc">Halayeb - <span data-ar="جرانيت أحمر كلاسيكي" data-en="Classic Red Granite">جرانيت أحمر كلاسيكي</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=400" alt="New Halayeb"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="حلايب الجديد" data-en="New Halayeb">حلايب الجديد</h3><p class="product-desc">New Halayeb - <span data-ar="جرانيت أحمر فاخر" data-en="Premium Red Granite">جرانيت أحمر فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?w=400" alt="Nefertiti"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="نفرتيتي" data-en="Nefertiti">نفرتيتي</h3><p class="product-desc">Nefertiti - <span data-ar="جرانيت بيج فاخر" data-en="Premium Beige Granite">جرانيت بيج فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=400" alt="Aswan Red"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="أسوان أحمر" data-en="Aswan Red">أسوان أحمر</h3><p class="product-desc">Aswan Red - <span data-ar="جرانيت أحمر ملكي" data-en="Royal Red Granite">جرانيت أحمر ملكي</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=400" alt="Red Knights"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="ريد نايتس" data-en="Red Knights">ريد نايتس</h3><p class="product-desc">Red Knights - <span data-ar="جرانيت أحمر ناري" data-en="Fiery Red Granite">جرانيت أحمر ناري</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Verdi Ghazal"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="فيردي غزال" data-en="Verdi Ghazal">فيردي غزال</h3><p class="product-desc">Verdi Ghazal - <span data-ar="جرانيت أخضر فاخر" data-en="Premium Green Granite">جرانيت أخضر فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400" alt="Royal Red"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="رويال ريد" data-en="Royal Red">رويال ريد</h3><p class="product-desc">Royal Red - <span data-ar="جرانيت أحمر ملكي" data-en="Royal Red Granite">جرانيت أحمر ملكي</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Rosa Al-Nasr"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="روزا النصر" data-en="Rosa Al-Nasr">روزا النصر</h3><p class="product-desc">Rosa Al-Nasr - <span data-ar="جرانيت وردي فاخر" data-en="Premium Pink Granite">جرانيت وردي فاخر</span></p></div>
+                    </div>
+                    <div class="product-card fade-in">
+                        <div class="product-image"><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=400" alt="Rosa Hoody"></div>
+                        <div class="product-info"><h3 class="product-name" data-ar="روزا هودي" data-en="Rosa Hoody">روزا هودي</h3><p class="product-desc">Rosa Hoody - <span data-ar="جرانيت وردي داكن" data-en="Dark Pink Granite">جرانيت وردي داكن</span></p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="section section-dark" id="why">
+        <div class="container">
+            <h2 class="section-title fade-in" data-ar="لماذا تختار النخبة ستون؟" data-en="Why Choose Al Nokhba Stone?">لماذا تختار النخبة ستون؟</h2>
+            <p class="section-subtitle fade-in" data-ar="9 أسباب تجعلنا شريكك المثالي في عالم الحجر" data-en="9 reasons that make us your ideal partner in the stone world">9 أسباب تجعلنا شريكك المثالي في عالم الحجر</p>
+            <div class="why-grid">
+                <div class="why-item fade-in">
+                    <div class="why-number">01</div>
+                    <div class="why-icon"><i class="fas fa-mountain"></i></div>
+                    <h3 class="why-title" data-ar="توريد مباشر من المحاجر" data-en="Direct from Quarries">توريد مباشر من المحاجر</h3>
+                    <p class="why-desc" data-ar="نوفر لك الحجر مباشرة من المحاجر والمصانع المصرية بدون وسطاء" data-en="We provide stone directly from Egyptian quarries and factories without intermediaries">نوفر لك الحجر مباشرة من المحاجر والمصانع المصرية بدون وسطاء</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">02</div>
+                    <div class="why-icon"><i class="fas fa-ship"></i></div>
+                    <h3 class="why-title" data-ar="خبرة في التصدير العالمي" data-en="Global Export Expertise">خبرة في التصدير العالمي</h3>
+                    <p class="why-desc" data-ar="نصدر لأكثر من 15 دولة حول العالم بخبرة واسعة في التخليص الجمركي" data-en="We export to more than 15 countries worldwide with extensive customs clearance experience">نصدر لأكثر من 15 دولة حول العالم بخبرة واسعة في التخليص الجمركي</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">03</div>
+                    <div class="why-icon"><i class="fas fa-ruler-combined"></i></div>
+                    <h3 class="why-title" data-ar="مقاسات وتشطيبات مخصصة" data-en="Custom Sizes & Finishes">مقاسات وتشطيبات مخصصة</h3>
+                    <p class="why-desc" data-ar="نلبي طلباتك الخاصة بمقاسات وتشطيبات حسب متطلبات مشروعك" data-en="We meet your specific requests with custom sizes and finishes according to your project requirements">نلبي طلباتك الخاصة بمقاسات وتشطيبات حسب متطلبات مشروعك</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">04</div>
+                    <div class="why-icon"><i class="fas fa-building"></i></div>
+                    <h3 class="why-title" data-ar="توريد موجه للمشاريع" data-en="Project-Oriented Supply">توريد موجه للمشاريع</h3>
+                    <p class="why-desc" data-ar="حلول متكاملة للمشاريع السكنية والتجارية والفندقية الكبرى" data-en="Comprehensive solutions for major residential, commercial, and hotel projects">حلول متكاملة للمشاريع السكنية والتجارية والفندقية الكبرى</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">05</div>
+                    <div class="why-icon"><i class="fas fa-award"></i></div>
+                    <h3 class="why-title" data-ar="معايير جودة صارمة" data-en="Strict Quality Standards">معايير جودة صارمة</h3>
+                    <p class="why-desc" data-ar="فحص شامل لكل شحنة لضمان أعلى معايير الجودة العالمية" data-en="Thorough inspection of every shipment to ensure the highest global quality standards">فحص شامل لكل شحنة لضمان أعلى معايير الجودة العالمية</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">06</div>
+                    <div class="why-icon"><i class="fas fa-box"></i></div>
+                    <h3 class="why-title" data-ar="تعبئة آمنة وتوصيل سريع" data-en="Safe Packaging & Fast Delivery">تعبئة آمنة وتوصيل سريع</h3>
+                    <p class="why-desc" data-ar="تعبئة احترافية بألواح خشبية وحديدية لحماية الشحنة" data-en="Professional packaging with wooden and iron frames to protect the shipment">تعبئة احترافية بألواح خشبية وحديدية لحماية الشحنة</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">07</div>
+                    <div class="why-icon"><i class="fas fa-tags"></i></div>
+                    <h3 class="why-title" data-ar="أسعار تنافسية بقيمة حقيقية" data-en="Competitive Prices with Real Value">أسعار تنافسية بقيمة حقيقية</h3>
+                    <p class="why-desc" data-ar="أفضل الأسعار مقابل أعلى جودة في السوق المصري والعالمي" data-en="Best prices for the highest quality in the Egyptian and global market">أفضل الأسعار مقابل أعلى جودة في السوق المصري والعالمي</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">08</div>
+                    <div class="why-icon"><i class="fas fa-handshake"></i></div>
+                    <h3 class="why-title" data-ar="شراكة طويلة الأمد" data-en="Long-Term Partnership">شراكة طويلة الأمد</h3>
+                    <p class="why-desc" data-ar="نؤمن ببناء علاقات طويلة الأمد مع عملائنا المميزين" data-en="We believe in building long-term relationships with our distinguished clients">نؤمن ببناء علاقات طويلة الأمد مع عملائنا المميزين</p>
+                </div>
+                <div class="why-item fade-in">
+                    <div class="why-number">09</div>
+                    <div class="why-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3 class="why-title" data-ar="وثائق تصدير كاملة" data-en="Complete Export Documents">وثائق تصدير كاملة</h3>
+                    <p class="why-desc" data-ar="نوفر جميع الوثائق المطلوبة للتصدير بما في ذلك شهادة المنشأ" data-en="We provide all required export documents including certificate of origin">نوفر جميع الوثائق المطلوبة للتصدير بما في ذلك شهادة المنشأ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VIDEO SECTION ==================== -->
+    <section class="video-section" id="video">
+        <div class="play-btn" onclick="alert('Video will be displayed here')">
+            <i class="fas fa-play"></i>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT CTA ==================== -->
+    <section class="contact-cta" id="contact">
+        <div class="container">
+            <h2 class="contact-cta-title fade-in" data-ar="هل تبحث عن مورد رخام مصري موثوق؟" data-en="Looking for a trusted Egyptian marble supplier?">هل تبحث عن مورد رخام مصري موثوق؟</h2>
+            <p class="contact-cta-subtitle fade-in">Looking for a trusted Egyptian marble supplier?</p>
+            <a href="https://wa.me/201015021318" class="btn btn-gold btn-large fade-in" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span data-ar="احصل على عرض سعر مجاني" data-en="Get a Free Quote">احصل على عرض سعر مجاني</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <div class="logo-icon">الن</div>
+                        <div class="logo-text">
+                            <span data-ar="النخبة ستون" data-en="Al Nokhba Stone">النخبة ستون</span>
+                            <span>AL NOKHBA STONE</span>
+                        </div>
+                    </div>
+                    <p class="footer-about-text" data-ar="النخبة ستون... روعة الحجر المصري. نقدم لكم أفضل أنواع الرخام والجرانيت المصري والمستورد بأعلى معايير الجودة العالمية." data-en="Al Nokhba Stone... The Elegance of Egyptian Stone. We offer you the finest Egyptian and imported marble and granite with the highest global quality standards.">النخبة ستون... روعة الحجر المصري. نقدم لكم أفضل أنواع الرخام والجرانيت المصري والمستورد بأعلى معايير الجودة العالمية.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title" data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="#products" data-ar="المنتجات" data-en="Products">المنتجات</a></li>
+                        <li><a href="#work" data-ar="أعمالنا" data-en="Our Work">أعمالنا</a></li>
+                        <li><a href="#about" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                        <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title" data-ar="منتجاتنا" data-en="Our Products">منتجاتنا</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-ar="رخام مصري" data-en="Egyptian Marble">رخام مصري</a></li>
+                        <li><a href="#" data-ar="جرانيت مصري" data-en="Egyptian Granite">جرانيت مصري</a></li>
+                        <li><a href="#" data-ar="حجر جيري مصري" data-en="Egyptian Limestone">حجر جيري مصري</a></li>
+                        <li><a href="#" data-ar="رخام مستورد" data-en="Imported Marble">رخام مستورد</a></li>
+                        <li><a href="#" data-ar="جرانيت مستورد" data-en="Imported Granite">جرانيت مستورد</a></li>
+                        <li><a href="#" data-ar="كوارتز" data-en="Quartz">كوارتز</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+20 101 502 1318</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+20 109 584 0300</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@alnokhbastone.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span>www.alnokhbastone.com</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/201015021318" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p class="copyright-text" data-ar="© النخبة ستون. جميع الحقوق محفوظة." data-en="© Al Nokhba Stone. All Rights Reserved.">© النخبة ستون. جميع الحقوق محفوظة. | Al Nokhba Stone. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING BUTTONS ==================== -->
+    <a href="https://wa.me/201015021318" class="whatsapp-float" target="_blank" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <button class="back-to-top" id="backToTop" title="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // ==================== LANGUAGE SWITCHER ====================
+        let currentLang = 'ar';
+
+        function switchLang(lang, event) {
+            if (event) event.preventDefault();
+            if (lang === currentLang) return;
+
+            currentLang = lang;
+
+            // Update HTML lang and dir attributes
+            document.documentElement.lang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+            // Update language switcher buttons
+            document.querySelectorAll('.lang-switcher a').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent.trim() === lang.toUpperCase()) {
+                    btn.classList.add('active');
+                }
+            });
+
+            // Update all elements with data-ar and data-en attributes
+            document.querySelectorAll('[data-ar][data-en]').forEach(el => {
+                const newText = el.getAttribute('data-' + lang);
+                if (newText) {
+                    // Check if element has child elements (like spans)
+                    if (el.children.length === 0) {
+                        el.textContent = newText;
+                    } else {
+                        // For elements with children, only update text nodes
+                        updateTextNodes(el, newText);
+                    }
+                }
+            });
+
+            // Update page title
+            document.title = lang === 'ar' 
+                ? 'النخبة ستون | Al Nokhba Stone - روعة الحجر المصري'
+                : 'Al Nokhba Stone | النخبة ستون - The Elegance of Egyptian Stone';
+
+            // Update meta description
+            const metaDesc = document.querySelector('meta[name="description"]');
+            if (metaDesc) {
+                metaDesc.content = lang === 'ar'
+                    ? 'شركة النخبة ستون - رائدة في تصدير وتوريد الرخام والجرانيت المصري والمستورد بأعلى معايير الجودة العالمية'
+                    : 'Al Nokhba Stone - A leading company in exporting and supplying Egyptian and imported marble and granite with the highest global quality standards';
+            }
+
+            // Update WhatsApp button position based on RTL/LTR
+            const whatsappBtn = document.querySelector('.whatsapp-float');
+            const backToTopBtn = document.querySelector('.back-to-top');
+            if (lang === 'ar') {
+                whatsappBtn.style.left = '24px';
+                whatsappBtn.style.right = 'auto';
+                backToTopBtn.style.left = '96px';
+                backToTopBtn.style.right = 'auto';
+            } else {
+                whatsappBtn.style.right = '24px';
+                whatsappBtn.style.left = 'auto';
+                backToTopBtn.style.right = '96px';
+                backToTopBtn.style.left = 'auto';
+            }
+
+            // Update nav link underline position
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.style.setProperty('--underline-pos', lang === 'ar' ? 'right' : 'left');
+            });
+        }
+
+        function updateTextNodes(element, newText) {
+            // Find the first text node and update it
+            for (let i = 0; i < element.childNodes.length; i++) {
+                if (element.childNodes[i].nodeType === Node.TEXT_NODE) {
+                    element.childNodes[i].textContent = newText;
+                    return;
+                }
+            }
+            // If no text node found, prepend one
+            element.insertBefore(document.createTextNode(newText), element.firstChild);
+        }
+
+        // ==================== HEADER SCROLL EFFECT ====================
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // ==================== MOBILE MENU ====================
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        mobileMenuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // ==================== FADE IN ON SCROLL ====================
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const fadeInObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.2, rootMargin: '0px 0px -50px 0px' });
+
+        fadeElements.forEach(el => fadeInObserver.observe(el));
+
+        // ==================== PRODUCTS TABS ====================
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tab = btn.dataset.tab;
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                tabContents.forEach(content => content.classList.remove('active'));
+                document.getElementById(tab + '-tab').classList.add('active');
+            });
+        });
+
+        // ==================== BACK TO TOP ====================
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ==================== SMOOTH SCROLL FOR NAV LINKS ====================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Initialize with Arabic
+        switchLang('ar');
+    </script>
+</body>
+</html>
